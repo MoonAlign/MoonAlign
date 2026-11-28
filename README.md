@@ -44,7 +44,7 @@ Dsmp Fandom, yandere sim, Toxic MHA fans, Forsaken
 
 ⟡ - Fandom INTS - ⊹ 
 
-Life Series, LPS, MLP, HermitCraft, Empires SMP, MHA, MHA Vigilantes, Monster High, Misadventures SMP, K-Pop Demon Hunters, Yona of the dawn!
+Life Series, LPS, MLP, HermitCraft, Empires SMP, MHA, MHA Vigilantes, Monster High, Festivale SMP, K-Pop Demon Hunters, Yona of the dawn!
 
 
 
