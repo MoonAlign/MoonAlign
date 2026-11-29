@@ -46,6 +46,11 @@ Dsmp Fandom, yandere sim, Toxic MHA fans, Forsaken
 
 Life Series, LPS, MLP, HermitCraft, Empires SMP, MHA, MHA Vigilantes, Monster High, Festivale SMP, K-Pop Demon Hunters, Yona of the dawn!
 
+⟡ - Ships Int- ⊹
+KiriDeku, BakuDeku, KiriBaku, Erasercloud, TogaUraraka, RariTwi!
+
+⟡ - If you ship these ships and are toxic about it DNI - ⊹
+Izuocha, TwiPie, RariSpike.
 
 
    <img width="100" height="100" alt="lps gif _ Tumblr" src="https://github.com/user-attachments/assets/af48b4d7-07d3-4878-a433-4d3f7ba4bfa5" />
