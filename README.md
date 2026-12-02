@@ -38,6 +38,10 @@ Minors, Homophobic, Transphobic, People who forces religion, Weirdos, Bullies, P
 
 Minors Stay 45 feet away pls don’t chat with me on pony town or I will block you. Like 18+ are fine if you're under that age do not int, and also please get off the 18+ server if you are not 18 it's not safe for you to be on there! <3
 
+⟡ - If you Support DNI - ⊹
+
+Dream, Wilbur Soot, Sapnap, GNF, Iskall85, Stressmonster, Trump, MossMorale, Yan Sim Creator yuckie, GSONY24 that one MHA artist...., Beaplays, AvidMc, Marma1ade.
+
 ⟡ - Fandom DNIS - ⊹
 
 Dsmp Fandom, yandere sim, Toxic MHA fans, Forsaken
