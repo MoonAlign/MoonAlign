@@ -20,10 +20,6 @@ Moon/Kira but my friends and siblings call me Kiri for short, I’m an artist, m
 ⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊⊱·✶·⊰₊‿
 
 
-
-
-
-   
 ⟡ - Pony Town - ⊹
 
 If you found me on pony town hello! Please do not copy, steal, claim, screenshot or repost my skins on Pinterest! THIS ALSO APPLIES TO GIFTS SKINS THAT I MADE FOR MY FRIENDS. Inspo is fine just asked first if you are copying me You will be BLOCKED, espically if I see you troll others, or is just a terrible person. Also If you cover me I will block you. But also Feel free to come up to say hi just make sure to read my dni's thank you!
@@ -48,13 +44,7 @@ Dsmp Fandom, yandere sim, Toxic MHA fans, Forsaken
 
 ⟡ - Fandom INTS - ⊹ 
 
-Life Series, LPS, MLP, HermitCraft, Empires SMP, MHA, MHA Vigilantes, Monster High, Festivale SMP, K-Pop Demon Hunters, Yona of the dawn!
-
-⟡ - Ships Int- ⊹
-KiriDeku, BakuDeku, KiriBaku, Erasercloud, TogaUraraka, RariTwi!
-
-⟡ - If you ship these ships and are toxic about it DNI - ⊹
-Izuocha, TwiPie, RariSpike.
+Life Series, LPS, MLP, HermitCraft, Empires SMP, MHA, MHA Vigilantes, Monster High, Festivale SMP, Yona of the dawn!
 
 
    <img width="100" height="100" alt="lps gif _ Tumblr" src="https://github.com/user-attachments/assets/af48b4d7-07d3-4878-a433-4d3f7ba4bfa5" />
